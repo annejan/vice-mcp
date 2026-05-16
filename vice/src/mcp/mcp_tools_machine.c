@@ -75,6 +75,11 @@ static const mcp_resource_info_t resources_c64[] = {
     { "SidModel", "SID chip model (0=6581, 1=8580, ...)", 1 },
     { "CIA1Model", "CIA1 model (0=6526 old, 1=6526A new)", 1 },
     { "CIA2Model", "CIA2 model (0=6526 old, 1=6526A new)", 1 },
+    /* Drive 8 emulation — required for D64 autoload via vice.autostart. */
+    { "Drive8Type", "Drive 8 type (0=no drive, 1541, 1571, 1581, ...)", 1 },
+    { "Drive8TrueEmulation", "Drive 8 true (hardware-level) emulation (0=off, 1=on)", 0 },
+    { "VirtualDevice8", "Drive 8 virtual device emulation (0=off, 1=on)", 0 },
+    { "IECDevice8", "Drive 8 IEC bus device (0=off, 1=on)", 0 },
     { NULL, NULL, 0 }
 };
 
